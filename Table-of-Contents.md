@@ -14,7 +14,7 @@ Here you’ll find detailed information about blocks, items, biomes, mechanics, 
 
 ### 🧱 Blocks
 
-    Decorative Blocks
+    [[Decorative Blocks|Decorative Blocks]]
 
     Ores & Special Blocks
 
@@ -30,11 +30,9 @@ Here you’ll find detailed information about blocks, items, biomes, mechanics, 
 
 ### 🧪 Systems & Mechanics
 
-    Frozen Stellair Core Transformation
+    Frozen Stellar Core Transformation
 
     Unique Recipes & Crafting Mechanics
-
-    Quest System (if applicable)
 
 ### 🌍 Biomes & World Generation
 
@@ -51,22 +49,6 @@ Here you’ll find detailed information about blocks, items, biomes, mechanics, 
     Hostile Mobs
 
     Bosses & Events
-
-### 🧩 Crafting
-
-    Basic Recipes
-
-    Advanced Recipes
-
-    Holiday-Themed Crafting
-
-### 🧭 Progression Guide
-
-    Getting Started
-
-    Key Resource Gathering
-
-    Unlocking Advanced Areas
 
 ### 🔧 Development
 
